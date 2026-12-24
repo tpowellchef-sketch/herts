@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Find out about membership of The Hertfordshire Community Collective and register your interest.">
+<title>Membership | The Hertfordshire Community Collective</title>
+<link rel="stylesheet" href="css/style.css">
+</head><body>
+<div class="topline"><div class="wrap"><span>Working together for stronger communities across Hertfordshire</span><span>Creating change through community</span></div></div>
+<header><div class="wrap nav">
+  <a class="brand" href="index.html" aria-label="The Hertfordshire Community Collective home">
+    <img src="assets/logo.webp" alt="The Hertfordshire Community Collective logo">
+    <div class="brand-name"><span>The Hertfordshire</span>Community Collective</div>
+  </a>
+  <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+  <nav class="navlinks" id="navlinks" aria-label="Main navigation">
+    <a href="about.html">About</a><a href="projects.html">Our work</a><a href="activities.html">Activities</a>
+    <a href="events.html">Events</a><a href="news.html">News</a><a class="btn" href="membership.html">Become a member</a>
+  </nav>
+</div></header>
+<main>
+<section class="page-hero"><div class="wrap">
+<div class="breadcrumbs"><a href="index.html">Home</a> / Membership</div>
+<div class="eyebrow">Membership</div><h1>Be part of something bigger.</h1><p>Membership is a way to connect with the collective, hear about opportunities and contribute to positive change. We are developing the membership offer and welcome expressions of interest.</p>
+</div></section><section class="section"><div class="wrap"><div class="section-heading"><div class="eyebrow" style="color:var(--green)">Join the collective</div><h2>A place for people who care about community</h2><p>Membership can help people stay connected, take part and support the collective's development. The final membership categories, fees and benefits should be confirmed by the organisation before applications open.</p></div>
+<div class="membership-cards">
+<div class="membership-card"><span class="tag">Individuals</span><h3>Individual membership</h3><p>For people who want to connect with others and take part in community activity.</p><ul><li>Hear about news and opportunities</li><li>Find ways to get involved</li><li>Connect with other members</li></ul></div>
+<div class="membership-card featured"><span class="tag">Groups</span><h3>Community group membership</h3><p>For local groups interested in connecting, sharing experience and collaborating.</p><ul><li>Raise awareness of group activity</li><li>Explore partnership opportunities</li><li>Share skills and knowledge</li></ul></div>
+<div class="membership-card"><span class="tag">Organisations</span><h3>Organisation membership</h3><p>For organisations that want to build relationships and contribute to community-led work.</p><ul><li>Connect with local initiatives</li><li>Explore collaboration</li><li>Support shared community aims</li></ul></div>
+</div>
+<p class="form-note" style="margin-top:20px">These are proposed membership categories for website planning, not confirmed membership products or entitlements. Add approved fees, eligibility, voting rights and benefits before publishing applications.</p>
+</div></section>
+<section class="section soft"><div class="wrap content-grid">
+<div><div class="eyebrow" style="color:var(--green)">Register your interest</div><h2>Interested in becoming a member?</h2><p>Send an expression of interest and the team can follow up with membership information once the process is confirmed.</p><div class="info-strip">This demonstration form does not currently send or store submissions. Connect it to an approved form service or website backend before launch.</div></div>
+<form class="form-card" onsubmit="event.preventDefault(); alert('This is a preview form. Connect a form service or backend before collecting applications.');">
+<div class="form-grid">
+<div class="field"><label for="member-name">Name</label><input id="member-name" name="name" autocomplete="name" required></div>
+<div class="field"><label for="member-email">Email address</label><input id="member-email" name="email" type="email" autocomplete="email" required></div>
+<div class="field full"><label for="member-type">I'm interested as</label><select id="member-type" name="membership-type"><option>Individual</option><option>Community group</option><option>Organisation</option><option>Not sure yet</option></select></div>
+<div class="field full"><label for="member-message">Anything you'd like us to know? (optional)</label><textarea id="member-message" name="message"></textarea></div>
+<div class="field full"><button class="btn" type="submit">Register interest</button><span class="form-note">Your details should only be collected once a privacy notice and secure submission method are in place.</span></div>
+</div></form>
+</div></section>
+</main>
+<footer><div class="wrap">
+  <div class="footer-grid">
+    <div><h3>The Hertfordshire Community Collective</h3><p>Bringing people together to create positive change through community.</p></div>
+    <div><h3>Explore</h3><a href="about.html">About us</a><a href="projects.html">Our work</a><a href="activities.html">Activities</a><a href="events.html">Events</a></div>
+    <div><h3>Get involved</h3><a href="membership.html">Membership</a><a href="volunteer.html">Volunteer</a><a href="contact.html">Contact us</a></div>
+    <div><h3>Keep in touch</h3><a href="news.html">News & updates</a><a href="contact.html">Make an enquiry</a></div>
+  </div>
+  <div class="footer-bottom"><span>© <span id="year"></span> The Hertfordshire Community Collective</span><span>Privacy policy · Accessibility · Website information</span></div>
+</div></footer>
+<script src="js/main.js" defer></script>
+</body></html>
