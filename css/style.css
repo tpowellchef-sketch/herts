@@ -38,17 +38,6 @@ h1, h2, h3 { font-family: Georgia, 'Times New Roman', serif; line-height: 1.12; 
 h1 { font-size: clamp(2.7rem, 5.7vw, 5rem); margin: 18px 0 20px; max-width: 720px; }
 .hero p { max-width: 580px; font-size: 1.12rem; color: #eef4ed; margin: 0 0 30px; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
-.hero .btn.outline.hero-outline {
-  background: rgba(5, 47, 33, 0.85);
-  color: var(--white);
-  border-color: var(--white);
-}
-.hero .btn.outline.hero-outline:hover,
-.hero .btn.outline.hero-outline:focus-visible {
-  background: var(--white);
-  color: var(--forest);
-  border-color: var(--white);
-}
 .intro { padding: 82px 0; background: var(--cream); }
 .intro-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 65px; align-items: center; }
 .intro h2, .section-heading h2 { font-size: clamp(2rem, 3.5vw, 3.1rem); color: var(--forest); margin: 12px 0 18px; }
@@ -76,4 +65,62 @@ section { scroll-margin-top: 100px; }
 .membership-panel h3 { font-size: 1.55rem; margin: 0 0 12px; }
 .membership-panel ul { padding-left: 20px; color: #56665b; margin-bottom: 22px; }
 .news-grid { display: grid; grid-template-columns: 1.25fr .75fr; gap: 24px; }
-.news-feature { min-height: 300px; border-radius: 7px; padding: 30px; display: flex; flex-direction: column; justify-content: end; color: white; background: linear-gradient(0deg, rgba(4,45,
+.news-feature { min-height: 300px; border-radius: 7px; padding: 30px; display: flex; flex-direction: column; justify-content: end; color: white; background: linear-gradient(0deg, rgba(4,45,29,.9), rgba(4,45,29,.08)), url('assets/community-1.jpg') center/cover, #6c9165; }
+.news-feature h3 { font-size: 2rem; margin: 8px 0; }
+.news-side { display: grid; gap: 18px; }
+.news-item { padding: 23px; background: white; border: 1px solid #e6ece5; border-radius: 7px; }
+.news-item small { color: var(--green); font-weight: 800; text-transform: uppercase; letter-spacing: .1em; }
+.news-item h3 { margin: 8px 0; color: var(--forest); font-size: 1.25rem; }
+.get-involved { background: #edf3df; padding: 64px 0; }
+.involved-inner { display: flex; justify-content: space-between; align-items: center; gap: 30px; }
+.involved-inner h2 { margin: 0 0 8px; color: var(--forest); font-size: 2.3rem; }
+.involved-inner p { margin: 0; color: var(--muted); }
+footer { background: #052d20; color: #eaf1e9; padding: 58px 0 22px; }
+.footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 35px; padding-bottom: 40px; }
+footer h3 { color: white; font-size: 1.2rem; margin: 0 0 15px; }
+footer p, footer a { color: #c4d3c7; font-size: .92rem; }
+footer a { display: block; margin: 8px 0; }
+footer a:hover { color: var(--lime); }
+.footer-bottom { border-top: 1px solid rgba(255,255,255,.16); padding-top: 18px; color: #b7c8ba; font-size: .82rem; display: flex; justify-content: space-between; gap: 16px; }
+
+@media (max-width: 950px) {
+  .navlinks { gap: 13px; font-size: .84rem; }
+  .brand { min-width: 190px; }
+  .cards { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 760px) {
+  .topline .wrap { justify-content: center; text-align: center; }
+  .topline span:last-child { display: none; }
+  .nav { min-height: 76px; }
+  .brand img { width: 56px; height: 56px; }
+  .menu-toggle { display: block; }
+  .navlinks { display: none; position: absolute; top: 76px; left: 0; right: 0; background: white; padding: 18px 22px 24px; border-bottom: 1px solid #e5ece5; flex-direction: column; align-items: stretch; gap: 14px; }
+  .navlinks.open { display: flex; }
+  .navlinks .btn { text-align: center; }
+  .hero { min-height: 550px; }
+  .hero-content { padding: 70px 0; }
+  .intro-grid, .membership-grid, .news-grid { grid-template-columns: 1fr; gap: 28px; }
+  .cards { grid-template-columns: 1fr; }
+  .section, .intro { padding: 62px 0; }
+  .involved-inner { align-items: flex-start; flex-direction: column; }
+  .footer-grid { grid-template-columns: repeat(2, 1fr); }
+  .footer-grid > div:first-child { grid-column: 1 / -1; }
+  .footer-bottom { flex-direction: column; }
+}
+
+.hero .hero-actions a.btn.outline.hero-outline,
+.hero .hero-actions a.btn.outline.hero-outline:link,
+.hero .hero-actions a.btn.outline.hero-outline:visited {
+  background-color: #052f21;
+  color: #ffffff;
+  border: 2px solid #ffffff;
+}
+
+.hero .hero-actions a.btn.outline.hero-outline:hover,
+.hero .hero-actions a.btn.outline.hero-outline:focus-visible {
+  background-color: #ffffff;
+  color: #073f2b;
+  border-color: #ffffff;
+}
+```[cite: 2]
